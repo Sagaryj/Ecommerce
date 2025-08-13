@@ -18,7 +18,7 @@ function SigninScreen(props) {
     return () => {
       //
     };
-  }, [userInfo]);
+  }, [userInfo, redirect, props.history]);
 
   const submitHandler = (e) => {
     e.preventDefault();
@@ -51,10 +51,10 @@ function SigninScreen(props) {
           <button type="submit" className="button primary">Signin</button>
         </li>
         <li>
-          New to amazona?
+          New to TECHSPIRE?
         </li>
         <li>
-          <Link to={redirect === "/" ? "register" : "register?redirect=" + redirect} className="button secondary text-center" >Create your amazona account</Link>
+          <Link to={redirect === "/" ? "register" : "register?redirect=" + redirect} className="button secondary text-center" >Create your TECHSPIREs account</Link>
         </li>
       </ul>
     </form>

@@ -79,7 +79,7 @@ router.put('/:id', isAuth, isAdmin, async (req, res) => {
 router.delete('/:id', isAuth, isAdmin, async (req, res) => {
   const deletedProduct = await Product.findById(req.params.id);
   if (deletedProduct) {
-    await deletedProduct.remove();
+    await deletedProduct.deleteOne();
     res.send({ message: 'Product Deleted' });
   } else {
     res.send('Error in Deletion.');

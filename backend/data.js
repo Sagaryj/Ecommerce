@@ -10,6 +10,7 @@ export default {
       rating: 4.5,
       numReviews: 10,
       countInStock: 6,
+      description: 'A stylish slim-fit shirt for modern fashion.',
     },
     {
       _id: '2',
@@ -19,7 +20,9 @@ export default {
       price: 50,
       brand: ' Nike',
       rating: 4.2,
-      numReviews: 5
+      numReviews: 5,
+      countInStock: 8,
+      description: 'A comfortable fit shirt perfect for casual wear.'
     },
     {
       _id: '3',
@@ -31,6 +34,7 @@ export default {
       rating: 4.5,
       numReviews: 8,
       countInStock: 6,
+      description: 'High-quality pants for professional and casual wear.',
     }, {
       _id: '4',
       name: 'Best Pants',
@@ -41,6 +45,7 @@ export default {
       rating: 4.5,
       numReviews: 8,
       countInStock: 6,
+      description: 'Premium pants with excellent comfort and style.',
     },
   ]
 }
